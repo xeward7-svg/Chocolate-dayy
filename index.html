@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Chocolate Day 🍫</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="fade-in">
+
+  <!-- Dark / Light Toggle -->
+  <div class="toggle">
+    <button onclick="toggleMode()">🌙</button>
+  </div>
+
+  <!-- Sparkles -->
+  <div id="sparkle-container"></div>
+
+  <div class="container">
+    <div class="card">
+
+      <h1>Happy Chocolate Day 🍫🤎</h1>
+
+      <p class="sweet-text fade-text">
+        Just like chocolate bacha 🥺, you make everything sweeter bacha mele 🥺🥺 🎀  
+        <br><br>
+        The only difference is… my bacha is the sweetest 🥹 🤎  
+        <br><br>
+        Mela rasgullaa bacha umahhhhhh 😘 😘
+      </p>
+
+      <img src="choco.gif" alt="Chocolate" class="gif">
+
+      <!-- Valentine Countdown -->
+      <div class="countdown">
+        💖 Valentine’s Day in <span id="timer">--</span>
+      </div>
+
+      <button class="main-btn" onclick="goSurprise()">
+        For you 🤎
+      </button>
+
+      <!-- Music -->
+      <div class="music-control">
+        <button onclick="toggleMusic()">🎵 Play music</button>
+      </div>
+
+      <audio id="bgMusic" src="song.mp3"></audio>
+
+    </div>
+
+    <footer>
+      Made with 🍫 & 💖
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
